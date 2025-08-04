@@ -1,1 +1,2 @@
 # Crypture1.0
+# 🔐 Crypture – Outil de chiffrement Python  Crypture est un outil 🧰 de cybersécurité développé en Python 🐍. Il permet de **chiffrer 🔒 et déchiffrer 🔓 des messages et fichiers** localement.   Idéal pour apprendre la cryptographie, la manipulation de fichiers et la sécurité informatique 🧠.  ---  ## 📦 Installation  ### Prérequis : - Python 3.7 ou plus - `pip` installé  ### 1. Clone le dépôt : ```bash git clone https://github.com/ton-pseudo/crypture.git cd crypture
